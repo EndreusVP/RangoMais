@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/frontend/css/main.css">
+    <link rel="stylesheet" href="/frontend/css/header.css">
+    <link rel="stylesheet" href="frontend/css/cards-categoria.css">
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="frontend/assets/logo.png" type="image/x-icon">
+
+    <title>Rango+</title>
+</head>
+
+<body>
+    <header id="header">
+
+        <a href="#home"><img class="logo" src="frontend/assets/logo.png" alt="logo do site"></a>
+
+        <form class="campo-pesquisa">
+            <button class="botao-pesquisa" type="submit">
+                <i class="fas fa-search"></i>
+            </button>
+            <input class="pesquisa" type="text" placeholder="Pesquisar...">
+        </form>
+
+    </header>
+    <main>
+        <section class="categoria">
+
+            <h1>Categorias</h1>
+
+            <div class="cards-categoria">
+        
+                <button class="card-burgueria"> <div class="overlay-cards-categorias">Burguerias</div> </button>
+                <button class="card-pizzaria"> <div class="overlay-cards-categorias">Pizzarias</div> </button>
+                <button class="card-churrascaria"> <div class="overlay-cards-categorias">Churrascarias</div> </button>
+                <button class="card-saudavel"> <div class="overlay-cards-categorias">Saudáveis</div> </button>
+
+            </div>
+
+        </section>
+        <section class="top-restaurantes">
+
+            <h1>Top 5 Restaurantes</h1>
+
+            <div class="cards-geral"></div>
+
+        </section>
+        <section class="restaurantes">
+            
+            <h1> Nossos Restaurantes</h1>
+
+            <div class="cards-geral"></div>
+
+        </section>
+    </main>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#ranking">Ranking</a></li>
+            <li><a href="#restaurantes">Restaurantes</a></li>
+            <li><a href="#perfil">Perfil</a></li>
+        </ul>
+    </nav>
+
+</body>
+
+</html>

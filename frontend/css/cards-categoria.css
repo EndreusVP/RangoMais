@@ -1,0 +1,75 @@
+.categoria {
+    width: 100vw;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.cards-categoria {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-burgueria, .card-pizzaria, .card-churrascaria, .card-saudavel {
+    width: 20%;
+    height: 60%;
+    border-radius: 10px;
+    margin: 10px;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    border: none;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.card-burgueria {
+    background-image: url('../assets/fundo-card-burguer.png');
+}
+
+.card-pizzaria {
+    background-image: url('../assets/fundo-card-pizza.jpg');
+}
+
+.card-churrascaria {
+    background-image: url('../assets/fundo-card-churrascaria.webp');
+}
+
+.card-saudavel {
+    background-image: url('../assets/fundo-card-saudavel.png');
+}
+
+.card-burgueria:hover, .card-pizzaria:hover, .card-churrascaria:hover, .card-saudavel:hover {
+    transform: scale(1.05);
+    transition: all 0.5s ease-in-out;
+}
+
+.overlay-cards-categorias{
+    width: 100%;
+    height: 100%;
+    z-index: 99;
+    background-color: rgba(0, 0, 0, 0.652);
+    color: white;
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+    border-radius: 10px;
+}
+
+.overlay-cards-categorias:hover{
+    color: rgba(0, 0, 0, 0);
+    background-color: rgba(0, 0, 0, 0);
+
+    transition: all 0.5s ease-in-out;
+}
+
+
+
+

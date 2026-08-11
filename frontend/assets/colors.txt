@@ -1,0 +1,9 @@
+| Elemento         | Cor       |
+| ---------------- | --------- |
+| Fundo            | `#F8F9FA` |
+| Cards            | `#FFFFFF` |
+| Cor principal    | `#FF6B35` |
+| Cor secundária   | `#FF9F1C` |
+| Texto principal  | `#1F2937` |
+| Texto secundário | `#6B7280` |
+| Borda            | `#E5E7EB` |
